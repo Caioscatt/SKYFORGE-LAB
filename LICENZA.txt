@@ -1,0 +1,27 @@
+SKYFORGE LAB
+Copyright (c) 2026 Caio Scattolini. Sviluppato per Aurora Rocketry.
+
+1. DI CHI È
+   Il programma (codice, pagine, testi, grafica) è di Caio Scattolini. È nato dentro Aurora Rocketry ed è stato messo a punto e
+   provato sui razzi, sui voli e sugli strumenti del team. Razzi, motori, pezzi CAD, foto, logo, simulatore e documenti del team
+   (il "pacchetto Aurora Rocketry", elencato in tools/pacchetto_team.py) restano del team e non sono coperti da questa licenza.
+
+2. CHI LO PUÒ USARE
+   Chi ha ricevuto da Caio Scattolini una chiave di installazione. La chiave vale per un computer. Aurora Rocketry e i suoi membri
+   lo usano secondo l'accordo fra il team e l'autore.
+
+3. MODIFICHE
+   Il codice si può leggere e modificare per uso proprio, a proprio rischio. Una copia modificata deve continuare a dire che è
+   modificata, nella pagina e nei report. Non si può togliere il nome dell'autore.
+
+4. COPIE
+   Non si può dare ad altri, pubblicare o vendere il programma, modificato o no, senza il permesso scritto dell'autore.
+
+5. NESSUNA GARANZIA
+   I risultati sono stime. Chi progetta, costruisce e lancia un razzo controlla i calcoli, segue le regole del campo di lancio e
+   risponde di quello che fa. Nei limiti permessi dalla legge, l'autore non risponde di danni nati dall'uso del programma, tanto
+   meno da una versione modificata.
+
+6. PROGRAMMI DI ALTRI
+   three.js (licenza MIT), RocketPy (licenza MIT), OpenRocket e RASAero II hanno la loro licenza e il loro autore.
+   RocketPy: Copyright (c) 2018 Giovani Hidalgo Ceotto e RocketPy Team, https://github.com/RocketPy-Team/RocketPy
